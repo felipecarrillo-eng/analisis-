@@ -1,0 +1,24 @@
+Introducción
+
+Al revisar el proyecto EcoHuerta, me dediqué a entender cómo está organizado visualmente, cómo utiliza Tailwind CSS v4 con sus tokens en  y qué elementos de diseño, componentes y buenas prácticas de accesibilidad incorpora.
+La idea de este informe es sencilla: contar qué me gustó del proyecto, qué cosas aprendí de su propuesta visual y también señalar oportunidades para hacerlo todavía mejor. No es solo un análisis técnico, sino también una reflexión sobre cómo se siente usar la página.
+Mapa general de la interfaz
+Al navegar por EcoHuerta, me di cuenta de que cada sección tiene un propósito claro dentro de la experiencia del usuario:
+
+Sección	Para qué sirve
+Header	Es la guía principal: desde aquí puedes moverte a cualquier parte del sitio. Incluye el logo y los enlaces principales.
+Hero	Es la primera impresión: comunica el mensaje central y destaca la llamada a la acción. Aquí es donde el sitio “te da la bienvenida”.
+Grid de cultivos	Muestra tarjetas con los cultivos o productos. Permite explorar y conocer sus características de un vistazo.
+Seasons	Organiza los cultivos según la temporada o etapa del año, haciendo la experiencia más educativa y fácil de seguir.
+Testimonials	Aquí los usuarios cuentan sus experiencias, generando confianza y credibilidad.
+CTA de conversión	Son secciones que te invitan a participar o suscribirte, con mensajes claros que motivan acción.
+Contacto	Permite enviar mensajes mediante un formulario, de forma directa y sencilla.
+Suscripción	Captura correos electrónicos para enviar boletines o información útil.
+Footer	Cierra la página con enlaces complementarios, redes sociales y detalles adicionales que completan la experiencia.
+Una de las cosas que más me llamó la atención fue el uso de tokens centralizados en theme Esto hace que mantener una identidad visual coherente sea mucho más sencillo.
+Algunos aspectos clave que noté:
+Colores: No solo para la identidad (primario y acento), sino también para fondos, elementos de superficie y estados como hover y focus. Incluso hay versiones pensadas para el modo oscuro, lo que es un plus.
+Tipografía: Los títulos, subtítulos y textos mantienen una coherencia increíble gracias a los tamaños, pesos y familias definidas.
+Breakpoints o puntos de quiebre: Permiten que la página se vea bien en cualquier dispositivo sin necesidad de repetir estilos.
+Espaciado y formas: Márgenes, paddings, sombras y bordes redondeados siguen una escala uniforme, haciendo que los componentes se vean armónicos y ordenados.
+En resumen, estos tokens hacen que el diseño sea consistente, más fácil de mantener y que la experiencia visual sea agradable, sin importar si estás en modo claro u oscuro.
